@@ -2,6 +2,8 @@
 
 A 3D driving practice game for the browser. Drive around a low-poly town under **California traffic law**: if you break a rule, the police pull you over and write you a ticket that explains the law and how to do it right. There's also a DMV-style road test with an examiner.
 
+**Play it:** https://asherhawk-school.github.io/learners-permit/ (needs a keyboard; click the page once so it gets your keys)
+
 Built with TypeScript, Three.js and Vite. All models, textures and sounds are generated in code, so there are no asset files.
 
 ## Run it
